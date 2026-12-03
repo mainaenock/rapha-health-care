@@ -1,0 +1,88 @@
+:root {
+  --rapha-blue: #1d4ed8;
+  --rapha-navy: #172554;
+  --rapha-mint: #dff7ef;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #1f2937;
+  background: #f8fafc;
+}
+
+.rapha-gradient {
+  background: linear-gradient(135deg, #172554 0%, #1d4ed8 62%, #14b8a6 100%);
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.875rem;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.stat-card {
+  border-left: 4px solid var(--rapha-blue);
+}
+
+.status-badge {
+  display: inline-block;
+  border-radius: 9999px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-approved,
+.status-paid,
+.status-completed,
+.status-active {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-rejected,
+.status-failed,
+.status-disabled,
+.status-cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-wrap th,
+.table-wrap td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.notice {
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+@media (max-width: 640px) {
+  .table-wrap th,
+  .table-wrap td {
+    min-width: 120px;
+  }
+}

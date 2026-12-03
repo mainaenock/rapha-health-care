@@ -1,0 +1,2 @@
+.obj-cover{object-fit:cover;object-position:center;}
+    input:focus,select:focus,textarea:focus{outline:none;ring:2px;border-color:#0369a1;box-shadow:0 0 0 3px rgba(3,105,161,0.15);}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#bae6fd"/>
+  <circle cx="100" cy="200" r="80" fill="#0369a1"/>
+  <!-- hair -->
+  <path d="M100 38c-26 0-38 18-38 42 0 8 2 16 4 20h4l-2-20c0-14 12-26 32-26s32 12 32 26l-2 20h4c2-4 4-12 4-20 0-24-12-42-38-42z" fill="#3d2b1f"/>
+  <!-- face -->
+  <ellipse cx="100" cy="82" rx="30" ry="34" fill="#f4c7a1"/>
+  <path d="M70 74c2-20 14-30 30-30s28 10 30 30c0 0-6-8-16-10-8 6-24 8-44 10z" fill="#3d2b1f"/>
+  <circle cx="89" cy="82" r="3" fill="#1f2937"/>
+  <circle cx="111" cy="82" r="3" fill="#1f2937"/>
+  <path d="M92 97c5 3 11 3 16 0" stroke="#9c6644" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="82" cy="90" r="4" fill="#f9a8a8" opacity="0.5"/>
+  <circle cx="118" cy="90" r="4" fill="#f9a8a8" opacity="0.5"/>
+  <!-- white coat -->
+  <path d="M100 112c-10 0-18 3-24 8l-14 10-4 70h84l-4-70-14-10c-6-5-14-8-24-8z" fill="#ffffff"/>
+  <path d="M100 114l-8 8 8 46 8-46z" fill="#e0f2fe"/>
+  <path d="M92 122l-14 10 6 30" stroke="#e5e7eb" stroke-width="2" fill="none"/>
+  <path d="M108 122l14 10-6 30" stroke="#e5e7eb" stroke-width="2" fill="none"/>
+  <!-- stethoscope -->
+  <path d="M88 130v18c0 8 5 12 12 12s12-4 12-12v-18" stroke="#0369a1" stroke-width="3.5" fill="none"/>
+  <circle cx="100" cy="168" r="6" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+  <path d="M62 150l-8 24" stroke="#0369a1" stroke-width="3" fill="none"/>
+  <circle cx="53" cy="178" r="5" fill="#0369a1"/>
+  <!-- collar -->
+  <path d="M84 114l16 18 16-18" fill="none" stroke="#0369a1" stroke-width="2.5"/>
+</svg>

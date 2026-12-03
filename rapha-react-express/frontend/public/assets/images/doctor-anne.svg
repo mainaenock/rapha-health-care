@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#99f6e4"/>
+  <circle cx="100" cy="200" r="80" fill="#0f766e"/>
+  <!-- head wrap / hair -->
+  <path d="M100 34c-28 0-44 16-44 44 0 10 4 20 8 24l6-4c-4-6-6-12-6-20 0-16 14-24 36-24s36 8 36 24c0 8-2 14-6 20l6 4c4-4 8-14 8-24 0-28-16-44-44-44z" fill="#0f766e"/>
+  <!-- face -->
+  <ellipse cx="100" cy="84" rx="29" ry="33" fill="#c68642"/>
+  <circle cx="89" cy="82" r="3" fill="#1f2937"/>
+  <circle cx="111" cy="82" r="3" fill="#1f2937"/>
+  <path d="M92 99c5 3 11 3 16 0" stroke="#7c4a1e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- earrings -->
+  <circle cx="70" cy="92" r="3.5" fill="#14b8a6"/>
+  <circle cx="130" cy="92" r="3.5" fill="#14b8a6"/>
+  <!-- white coat -->
+  <path d="M100 114c-10 0-18 3-24 8l-14 10-4 68h84l-4-68-14-10c-6-5-14-8-24-8z" fill="#ffffff"/>
+  <path d="M100 116l-8 8 8 44 8-44z" fill="#ccfbf1"/>
+  <path d="M92 124l-14 10 6 30" stroke="#e5e7eb" stroke-width="2" fill="none"/>
+  <path d="M108 124l14 10-6 30" stroke="#e5e7eb" stroke-width="2" fill="none"/>
+  <!-- stethoscope -->
+  <path d="M88 132v18c0 8 5 12 12 12s12-4 12-12v-18" stroke="#0f766e" stroke-width="3.5" fill="none"/>
+  <circle cx="100" cy="170" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+  <!-- collar -->
+  <path d="M84 116l16 18 16-18" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+</svg>

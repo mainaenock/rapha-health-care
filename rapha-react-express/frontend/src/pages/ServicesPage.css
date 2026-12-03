@@ -1,0 +1,7 @@
+.obj-cover{object-fit:cover;object-position:center;}
+    .hover-lift{transition:transform .2s,box-shadow .2s;}
+    .hover-lift:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(15,23,42,.12);}
+    .price-badge{background:linear-gradient(135deg,#172554,#0369a1);color:#fff;display:inline-block;border-radius:12px;padding:.45rem 1.1rem;font-size:1rem;font-weight:800;}
+    .faq summary{cursor:pointer;list-style:none;}
+    .faq summary::-webkit-details-marker{display:none;}
+    .anchor-nav a.active{background:#0369a1;color:#fff;}

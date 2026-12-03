@@ -1,0 +1,8 @@
+.hero-bg{background:url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600&q=75') center/cover no-repeat;}
+    .hero-overlay{background:linear-gradient(100deg,rgba(2,56,108,.92) 50%,rgba(20,184,166,.55) 100%);}
+    .obj-top{object-fit:cover;object-position:top;}
+    .service-hover{transition:transform .2s,box-shadow .2s;}
+    .service-hover:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(15,23,42,.12);}
+    .ticker-wrap{overflow:hidden;white-space:nowrap;}
+    .ticker{display:inline-block;animation:ticker 30s linear infinite;}
+    @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
