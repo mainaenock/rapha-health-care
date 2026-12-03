@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 const databaseId = process.env.D1_DATABASE_ID;
 if (!/^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i.test(databaseId ?? '') ||
     databaseId === '958da38a-d9f4-4a6c-844d-4b3f09c5075d') {
-  console.error('Set D1_DATABASE_ID to the ID of the remote Rapha D1 database before deploying.');
+  console.error('Set D1_DATABASE_ID to the UUID of your Cloudflare D1 database. In Workers Builds, add it under Settings > Build > Build variables and secrets.');
   process.exitCode = 1;
 } else {
   const mode = 'worker';

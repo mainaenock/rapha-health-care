@@ -45,6 +45,8 @@ Open [the Worker login page](http://127.0.0.1:8787/login.html). The local D1 dat
 
 ## Deploy to Cloudflare
 
+Start with an empty Cloudflare D1 database. The SQL files in `backend/migrations` create the app's tables and populate the default roles and service catalog. They require only the new D1 database.
+
 1. Sign into your Cloudflare account and create a D1 database.
 
    ```powershell
@@ -91,7 +93,7 @@ Set these values in the connected Worker's **Settings > Build** in Cloudflare.
 | Root directory | `rapha-react-express` |
 | Build command | Leave blank |
 | Deploy command | `npm run cloudflare:deploy` |
-| Build variable `D1_DATABASE_ID` | UUID of the production D1 database with the migrations applied |
+| Build variables and secrets | Add `D1_DATABASE_ID` with the UUID of the new D1 database initialized above |
 
 The deploy command builds the React assets and Express Worker, then uploads them with the project's Cloudflare CLI (`cf`). Use a [Node.js version supported by `cf`](https://developers.cloudflare.com/cf/get-started/) for the build environment. Save the settings and retry the deployment once the updated commit is available in the connected branch.
 
