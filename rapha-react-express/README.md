@@ -82,6 +82,19 @@ Open [the Worker login page](http://127.0.0.1:8787/login.html). The local D1 dat
 
 The hosted database starts with roles and the service catalog. The demo users live in the separate local seed. The deployment script reads `D1_DATABASE_ID` from the environment on each run.
 
+### Deploy from a connected Git repository
+
+Set these values in the connected Worker's **Settings > Build** in Cloudflare.
+
+| Setting | Value |
+| --- | --- |
+| Root directory | `rapha-react-express` |
+| Build command | Leave blank |
+| Deploy command | `npm run cloudflare:deploy` |
+| Build variable `D1_DATABASE_ID` | UUID of the production D1 database with the migrations applied |
+
+The deploy command builds the React assets and Express Worker, then uploads them with the project's Cloudflare CLI (`cf`). Use a [Node.js version supported by `cf`](https://developers.cloudflare.com/cf/get-started/) for the build environment. Save the settings and retry the deployment once the updated commit is available in the connected branch.
+
 ## Integrations
 
 - **Paystack** uses `PAYSTACK_SECRET_KEY` and returns to the patient dashboard. Set `PAYSTACK_CALLBACK_URL` to the deployed `/dashboards/patient.html` URL.
